@@ -7,6 +7,7 @@ import { HeroSection } from '../components/HeroSection';
 import { ProgramBlock } from '../components/ProgramBlock';
 import { TestimonialsBlock } from '../components/TestimonialsBlock';
 import { CTABlock } from '../components/CTABlock';
+import { TeacherBlock } from '../components/TeacherBlock';
 
 const MainPageContainer = styled.div`
     display: flex;
@@ -82,6 +83,8 @@ export default function MainPage() {
             />
 
             <FeaturesBlock clickNumber={clickNumber} />
+
+            <TeacherBlock />
 
             <ProgramBlock />
 

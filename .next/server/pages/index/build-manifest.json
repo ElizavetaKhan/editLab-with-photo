@@ -6,16 +6,16 @@
   "rootMainFiles": [],
   "pages": {
     "/": [
-      "static/chunks/[root-of-the-server]__087c7494._.js",
-      "static/chunks/3ab2b_next_dist_compiled_next-devtools_index_c1c0239b.js",
-      "static/chunks/3ab2b_next_dist_compiled_ed80ebbf._.js",
-      "static/chunks/3ab2b_next_dist_shared_lib_bfd92a9d._.js",
-      "static/chunks/3ab2b_next_dist_client_a5971609._.js",
-      "static/chunks/3ab2b_next_dist_f6714ac1._.js",
-      "static/chunks/3ab2b_react-dom_96432d2c._.js",
-      "static/chunks/3ab2b_d7a50272._.js",
-      "static/chunks/Documents_JSprojects_editLab_pages_index_2da965e7._.js",
-      "static/chunks/turbopack-Documents_JSprojects_editLab_pages_index_3cd9fbac._.js"
+      "static/chunks/[root-of-the-server]__bb257eea._.js",
+      "static/chunks/32c36_next_dist_compiled_next-devtools_index_7e1605b5.js",
+      "static/chunks/32c36_next_dist_compiled_68fe3f6a._.js",
+      "static/chunks/32c36_next_dist_shared_lib_3568c473._.js",
+      "static/chunks/32c36_next_dist_client_f53a354c._.js",
+      "static/chunks/32c36_next_dist_782a3d66._.js",
+      "static/chunks/32c36_react-dom_2827953e._.js",
+      "static/chunks/32c36_7731a11f._.js",
+      "static/chunks/Documents_JSprojects_editLab photo_pages_index_2da965e7._.js",
+      "static/chunks/turbopack-Documents_JSprojects_editLab photo_pages_index_22c4225a._.js"
     ]
   },
   "ampFirstPages": []
